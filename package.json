@@ -1,0 +1,25 @@
+{
+  "name": "random-image-server",
+  "version": "1.0.0",
+  "description": "Serves random images from a given directory",
+  "homepage": "https://github.com/RhonanMS/random-image-server#readme",
+  "bugs": {
+    "url": "https://github.com/RhonanMS/random-image-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RhonanMS/random-image-server.git"
+  },
+  "license": "ISC",
+  "author": "Björn Eilers <bjoern@bjoern-eilers.de>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "heic-convert": "^2.1.0",
+    "sharp": "^0.34.5"
+  }
+}
