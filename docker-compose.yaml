@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  random-image-service:
+    # This tells Docker to pull the code and Dockerfile directly from GitHub
+    build: https://github.com/rhonanms/random-image-service.git
+    container_name: random-image-service
+    ports:
+      - "3000:3000"
+    # UPDATE THIS PATH to match your actual folder on CachyOS
+    volumes:
+      - /mnt/multimedia/photos:/app/images
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
